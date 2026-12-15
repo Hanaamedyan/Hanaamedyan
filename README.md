@@ -30,7 +30,7 @@ Before code, I worked in retail management and digital marketing, and I have a b
 
 ## Get in touch
 
-- Portfolio:
+- Portfolio: https://hanaamedyan.github.io/portfolio-1/
 - LinkedIn: https://www.linkedin.com/in/hana-amedyan-6b9b10234/
 - Email: hanaamedyan@hotmail.com
 
